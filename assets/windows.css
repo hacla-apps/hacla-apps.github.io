@@ -1,0 +1,43 @@
+/* Windowsソフトのページ専用。共通の style.css の後に読み込み、既存ページには影響しない。 */
+.pc .monitor { position: relative; margin-bottom: 26px; }
+.pc .monitor::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -22px;
+  width: 20%;
+  height: 17px;
+  transform: translateX(-50%);
+  background: #c9c5bb;
+  clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+}
+.pc .function-layout figure { padding-inline: 0; }
+.pc .function-layout .monitor { width: 92%; }
+.pc .function-layout figcaption { margin-top: 18px; }
+
+.wide-figure { margin-top: clamp(30px, 5vw, 56px); background: var(--field); padding: clamp(18px, 3.5vw, 42px) clamp(14px, 3.5vw, 42px) 0; }
+.wide-figure img { border: 1px solid var(--rule); background: #fff; }
+.wide-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin: clamp(16px, 3vw, 30px) calc(-1 * clamp(14px, 3.5vw, 42px)) 0; padding: 9px 13px; background: #fff; border-bottom: 1px solid var(--rule); }
+
+.uses { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(18px, 3vw, 36px); }
+.uses li { border-top: 1px solid var(--rule); padding-block: 16px; color: var(--muted); }
+.uses strong { display: block; color: var(--ink); margin-bottom: 4px; }
+
+.purchase { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-top: 22px; }
+.purchase .price { font-size: 15px; font-weight: 700; }
+.status-label { display: inline-block; margin-top: 22px; padding: 6px 12px; border: 1px solid var(--rule); background: var(--field); font-size: 13px; font-weight: 650; }
+.specs dd a, .document p a, .document dd a, .document li a { color: var(--accent); text-decoration: underline; text-underline-offset: .16em; overflow-wrap: anywhere; }
+.specs > p { margin-top: 20px; color: var(--muted); font-size: 14px; }
+.document ol, .document ul { padding-left: 1.4em; }
+.document li + li { margin-top: 6px; }
+.c.detail .intro h1.long-name { font-size: clamp(36px, 4.7vw, 68px); letter-spacing: -.055em; line-height: 1.08; }
+kbd { font-family: inherit; font-size: .92em; padding: 1px 6px; border: 1px solid var(--rule); border-radius: 4px; background: var(--field); white-space: nowrap; }
+.shortcuts > div { display: grid; grid-template-columns: 210px 1fr; gap: 10px; border-top: 1px solid var(--rule); padding-block: 10px; }
+.shortcuts dt, .shortcuts dd { margin: 0; }
+
+@media (max-width: 680px) {
+  .uses { grid-template-columns: 1fr; }
+  .c.detail .intro h1.long-name { font-size: clamp(32px, 9.5vw, 46px); }
+  .pc .function-layout .monitor { width: 94%; }
+  .shortcuts > div { grid-template-columns: 1fr; gap: 2px; }
+}

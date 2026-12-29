@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HACLA TradeChart Editor 無料版 サポート | HACLA</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/windows.css">
+</head>
+<body class="b c">
+<a class="skip" href="#main">本文へ</a>
+<header class="site-header"><div class="wrap bar">
+<a class="logo" href="../../index.html" aria-label="HACLA ホーム">HACLA<span>.</span></a>
+<nav aria-label="メイン"><a href="../../index.html#products">製品</a><a href="index.html">サポート</a></nav>
+</div></header>
+<main id="main" tabindex="-1" class="wrap document">
+<p class="context"><a href="../index.html">HACLA TradeChart Editor 無料版</a></p>
+<h1>サポート</h1>
+<p class="lead">HACLA TradeChart Editor 無料版（Version 1.2.1）は、チャート画像に線・図形・文字を書き込めるWindows用ソフトです。ソフトの画面と同梱の説明書では「トレード画像編集ソフト Free版」と表示されます。</p>
+
+<h2>動作環境</h2>
+<ul>
+<li>Windows 11 x64</li>
+<li>Microsoft Visual C++ v14 Runtime X64 14.44.35211.0以上（同梱していません）。導入にはインターネット接続と管理者の許可が必要な場合があります。会社のパソコンでは管理者にご相談ください。</li>
+<li>PythonやQtの別途導入は不要です。</li>
+</ul>
+
+<h2>ダウンロードと起動</h2>
+<ol>
+<li><a href="../index.html#availability">製品ページ</a>からZIPをダウンロードします。会員登録は不要です。</li>
+<li>ZIPを右クリックして「すべて展開」します。ZIPを開いたまま起動しないでください。インストールは不要です。</li>
+<li>展開先の「TradeChartAnnotatorFree.exe」をダブルクリックして起動します。</li>
+<li>EXE、<code>_internal</code> フォルダー、<code>docs</code> フォルダーは一緒に保管してください。</li>
+<li>DLL不足などが表示されて起動しない場合は、<a href="https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist">Microsoftの公式ページ</a>からX64版のRuntimeを導入し、もう一度起動してください。</li>
+</ol>
+
+<h2>ダウンロードしたファイルの確認</h2>
+<p>製品ページに、ZIPの大きさとSHA-256（ファイルの照合値）を載せています。確かめる場合は、ZIPのあるフォルダーでPowerShellを開き、次を実行して表示された値と比べてください。</p>
+<p><code>Get-FileHash .\TradeChartFree_v1.2.1.zip</code></p>
+
+<h2>基本の使い方</h2>
+<ol>
+<li>「画像を開く」でチャート画像（PNG・JPEG）を選びます。画像がないときは「白紙を作成」で始めます。</li>
+<li>左側のツールを選び、画像上で操作して注釈を付けます。色・線幅・文字サイズ・線種は下部で変更できます。</li>
+<li>「編集保存」で編集データ（.tcafree）を保存します。「編集を開く」から再編集できます。</li>
+<li>「別名保存」で完成画像をPNGまたはJPEGで書き出します。</li>
+</ol>
+
+<h2>終了と取り除き</h2>
+<ul>
+<li>必要な画像と編集データ（.tcafree）を別の場所へ保存してから、展開したフォルダーを取り除けます。</li>
+<li>Microsoftのランタイムはほかのソフトも使うため、一緒に削除しないでください。</li>
+</ul>
+
+<h2>よくある質問</h2>
+<dl class="faq">
+<dt>仕事でも使えますか。</dt>
+<dd>個人・法人を問わず、業務でも無料で利用できます。作成した画像は商用にも利用できます。元の画像や商標などの権利は、利用者が確認してください。</dd>
+<dt>書き出した画像から注釈を編集し直せますか。</dt>
+<dd>画像だけでは注釈を再編集できません。編集データ（.tcafree）も保存してください。</dd>
+<dt>前の版で保存したデータは開けますか。</dt>
+<dd>Version 1.2.0と保存形式は同じで、そのまま開けます。</dd>
+<dt>Windowsの警告が出ました。</dt>
+<dd>保護機能は無効にせず、表示された内容を記録してお問い合わせください。会社のパソコンでは管理者にご相談ください。</dd>
+<dt>ほかの人に配ってもよいですか。</dt>
+<dd>本ソフトの無断での再配布・改変・販売はできません（同梱の第三者ソフトウェアには、それぞれのライセンスが適用されます）。詳しくは同梱の利用条件をご覧ください。</dd>
+<dt>売買や投資助言の機能はありますか。</dt>
+<dd>画像を編集するためのソフトです。投資助言、自動取引、利益の保証は行いません。</dd>
+</dl>
+
+<h2>お問い合わせ</h2>
+<p>お問い合わせは <a href="mailto:hacla.apps@gmail.com">hacla.apps@gmail.com</a> へお寄せください。ソフト名と版、Windowsの版、画面の解像度と表示倍率、操作の手順、表示されたメッセージを添えてください。機密情報や個人情報、第三者の権利がある画像は、許諾を確認せずに送らないでください。</p>
+<p>現状のままで提供しており、対応時間・返信期限・継続的なサポートは保証しません。</p>
+<p class="note">© 2026 HACLA</p>
+</main>
+<footer><div class="wrap footer">
+<a class="logo" href="../../index.html" aria-label="HACLA ホーム">HACLA<span>.</span></a>
+<nav aria-label="フッター"><a href="index.html">サポート</a><a href="mailto:hacla.apps@gmail.com">hacla.apps@gmail.com</a></nav>
+</div></footer>
+</body>
+</html>
