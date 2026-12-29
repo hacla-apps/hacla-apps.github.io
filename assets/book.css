@@ -1,0 +1,10 @@
+/* 書籍のページ専用。style.css・windows.css の後に読み込み、既存ページには影響しない。 */
+.book .cover { width: min(56%, 300px); box-shadow: 0 1px 3px #312c2133, 0 10px 24px #312c2126; }
+.book .cover img { width: 100%; height: auto; }
+.c.book .intro h1.long-name { font-size: clamp(34px, 4.3vw, 60px); line-height: 1.16; word-break: auto-phrase; text-wrap: balance; }
+.book .tagline { word-break: auto-phrase; }
+
+@media (max-width: 680px) {
+  .c.book .intro h1.long-name { font-size: clamp(32px, 9.5vw, 46px); }
+  .c .gallery .cover { grid-column: 2; grid-row: 1; width: min(95%, 200px); }
+}
